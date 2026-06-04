@@ -1,0 +1,23 @@
+# Vector database (auto-generated, don't push)
+chroma_db/
+
+# PDFs / data files
+data/*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment / secrets
+.env
+*.env
+
+# Anaconda / virtual env
+.conda/
+env/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain
+langchain-openai
+langchain-core
+chromadb
+pdfplumber
+openai
+pydantic
